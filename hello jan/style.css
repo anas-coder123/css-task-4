@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    background-color: #d8eaf9;
+    padding: 5px;
+    border-left: 5px solid #6aa9e9;
+}
+
+a {
+    color: #0066cc;
+}
+
+.dog-photo {
+    float: right;
+    width: 220px;
+    margin-left: 20px;
+    border: 1px solid #ddd;
+}
+
+table {
+    width: 60%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid gray;
+}
+
+th {
+    background: #f0f0f0;
+    padding: 8px;
+}
+
+td {
+    padding: 6px;
+}
+
+form input {
+    width: 200px;
+    padding: 5px;
+}
